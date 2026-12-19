@@ -1,0 +1,6 @@
+*.enc
+salt.bin
+*.key
+*.pem
+guardado/
+respaldo_frio/
